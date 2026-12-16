@@ -1,0 +1,32 @@
+# 密码、本地配置,绝对不要提交
+.env
+*.env
+*.key
+
+# 原始数据与中间数据:体积大,按 docs/01 自行下载或重新生成
+data/raw/*.csv
+data/processed/*.csv
+!data/processed/powerbi/*.csv
+
+# 本地数据库文件
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# IDE 本地配置
+.idea/
+.vscode/
+
+# Power BI 临时文件
+~$*.pbix
+*.pbix.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
